@@ -1,0 +1,7 @@
+jupyter
+chromadb
+sentence-transformers
+pypdf
+requests
+matplotlib
+pandas
